@@ -1,0 +1,7 @@
+{
+  "name": "Mohammad Faizan Jan Seva Kendra",
+  "description": "A comprehensive portal for Mohammad Faizan Jan Seva Kendra, offering a wide range of CSC services, service request forms, status tracking, and advanced AI-powered tools for image, video, and text generation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
